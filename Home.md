@@ -21,4 +21,4 @@ http request message에 대한 적절한 처리를 통해 http response message�
 
 + [리소스란](https://github.com/jaehunLee-dev/be-java-web-server/wiki/%EB%A6%AC%EC%86%8C%EC%8A%A4)
 
-
++ [쿠키와 세션](https://github.com/jaehunLee-dev/be-java-web-server/wiki/%EC%BF%A0%ED%82%A4%EC%99%80-%EC%84%B8%EC%85%98)
