@@ -21,7 +21,7 @@ http request message에 대한 적절한 처리를 통해 http response message�
 
 ### [브라우저란](https://github.com/jaehunLee-dev/be-java-web-server/wiki/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80)
 
-### [URI란[(https://github.com/jaehunLee-dev/be-java-web-server/wiki/URI)
+### [URI란](https://github.com/jaehunLee-dev/be-java-web-server/wiki/URI)
 
 ### [리소스란](https://github.com/jaehunLee-dev/be-java-web-server/wiki/%EB%A6%AC%EC%86%8C%EC%8A%A4)
 
