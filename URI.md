@@ -15,7 +15,7 @@
 
 ### URI vs URL vs URN
 + URI = 식별자, URL = 식별자+위치, URN: 리소스의 이름
-+ 예를 들어, https://github.com/jaehunLee-dev는 다음과 같이 나눌 수 있다.
-++ URI/URL: https://github.com/jaehunLee-dev
-++ URI: github.com/jaehunLee-dev
-++ URN: jaehunLee-dev
++ 예를 들어, https://github.com/jaehunLee-dev는 다음과 같이 나눌 수 있다.  
+&nbsp;URI/URL: https://github.com/jaehunLee-dev.  
+&nbsp;URI: github.com/jaehunLee-dev.  
+&nbsp;URN: jaehunLee-dev.  
