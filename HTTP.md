@@ -57,5 +57,16 @@ HyperText Transfer Protocol.
 + Trace: 클라이언트-서버 사이의 모든 HTTP Application의 요청/응답을 따라가며 메시지의 이상 유무를 확인한다.
 + Options: 서버에게 특정 리소스가 어느 메소드를 지원하는지 물어본다.
 
-### HTTP 헤더 구성
-추후 작성 예정
+HTTP 메시지는 헤더와 바디로 구성된다. 다음은 HTTP 메시지를 구성하는 일부 요소들이다.
+### HTTP General Header
++ Content-Type: 본문의 미디어 타입(MIME)
++ Content-Length: Body의 길이
+
+### HTTP Request Header
++ Request Line: 어떤 웹서버로 접속(Host 부분)해서, 어떤 프로토콜 (HTTP/1.1)로 어떤 메소드(Get, Post..)로 무엇을 (html, css, file...)을 요청하는지에 대한 정보가 담긴다.
++ Host: 요청하려는 서버 호스트 이름과 포트번호
++ Cookie: 쿠키 값. Key:Value의 형태.
+
+### HTTP Response Header
++ Status Code: Request에 대한 처리 결과를 알려주는 상태 코드.
++ Location: 3xx 리다이렉션 상태코드 일 시, 리다이렉션 할 주소 정보
